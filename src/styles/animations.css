@@ -1,0 +1,395 @@
+/* ==============================================================================
+   Pure GPU-Composited Keyframes — Strictly transform & opacity ONLY (60–120fps)
+   ============================================================================== */
+
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scale(1) rotate(-1.5deg);
+    opacity: 0.94;
+  }
+  35% {
+    transform: scale(1.06, 0.94) rotate(1.5deg);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(0.96, 1.05) rotate(-1.8deg);
+    opacity: 0.9;
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    transform: translateY(0) scale(0.75);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(-22px) translateX(4px) scale(1.35) rotate(12deg);
+    opacity: 0.36;
+  }
+  100% {
+    transform: translateY(-48px) translateX(-4px) scale(2.05) rotate(26deg);
+    opacity: 0;
+  }
+}
+
+/* Shared opacity-only twinkle keyframes (used by trees, garland, fairy lights) */
+@keyframes lightTwinkleOpacity {
+  0%, 100% {
+    opacity: 0.36;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes ornamentSway {
+  0%, 100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes rotateVinyl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Pure scaleY equalizer — zero layout reflow */
+@keyframes equalizerWave {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes softPulseHalo {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes ornamentPendulum {
+  0%, 100% {
+    transform: rotate(-2.8deg);
+  }
+  50% {
+    transform: rotate(2.8deg);
+  }
+}
+
+@keyframes treeGentleSway {
+  0%, 100% {
+    transform: rotate(-0.8deg);
+  }
+  50% {
+    transform: rotate(0.8deg);
+  }
+}
+
+@keyframes giftWiggle {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  20% {
+    transform: rotate(-5deg) translateY(-4px);
+  }
+  45% {
+    transform: rotate(5deg) translateY(-5px);
+  }
+  70% {
+    transform: rotate(-3deg) translateY(-2px);
+  }
+  88% {
+    transform: rotate(2deg) translateY(0);
+  }
+}
+
+@keyframes giftSparkle {
+  0%, 100% {
+    opacity: 0.22;
+    transform: scale(0.76);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes santaTrailTwinkle {
+  0%, 100% {
+    opacity: 0.24;
+    transform: scale(0.72);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes santaReindeerPrance {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-2deg);
+  }
+}
+
+@keyframes santaZzzFloat {
+  0% {
+    opacity: 0;
+    transform: translate(0, 4px) scale(0.75);
+  }
+  25% {
+    opacity: 0.95;
+  }
+  75% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(8px, -16px) scale(1.12);
+  }
+}
+
+@keyframes santaMiniWave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-18deg);
+  }
+  55% {
+    transform: rotate(10deg);
+  }
+  80% {
+    transform: rotate(-14deg);
+  }
+}
+
+@keyframes xmasSantaBreathe {
+  0%, 100% {
+    transform: translateY(0px) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scaleY(1.012);
+  }
+}
+
+@keyframes xmasSantaBlink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes xmasSantaSackJiggle {
+  0%, 84%, 100% {
+    transform: rotate(0deg);
+  }
+  88% {
+    transform: rotate(-2.2deg);
+  }
+  92% {
+    transform: rotate(2deg);
+  }
+  96% {
+    transform: rotate(-1.2deg);
+  }
+}
+
+/* Mean & Yuth Winter Snow Scene — Pure transform & opacity */
+@keyframes sceneSnowDrift {
+  0% {
+    transform: translate3d(0, -18px, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(26px, 210px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes coupleScarfWind {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  40% {
+    transform: rotate(5deg);
+  }
+  75% {
+    transform: rotate(-2.5deg);
+  }
+}
+
+@keyframes coupleIdleBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2.6px);
+  }
+}
+
+@keyframes yuthRollBall {
+  0%, 100% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  45% {
+    transform: translateX(10px) rotate(22deg);
+  }
+  65% {
+    transform: translateX(10px) rotate(22deg);
+  }
+}
+
+@keyframes yuthBuildArm {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  45% {
+    transform: rotate(-9deg);
+  }
+  65% {
+    transform: rotate(-6deg);
+  }
+}
+
+@keyframes meanDecorateArm {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  35% {
+    transform: rotate(6.5deg);
+  }
+  60% {
+    transform: rotate(-2deg);
+  }
+}
+
+@keyframes snowmanCarrotNudge {
+  0%, 30%, 100% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  42% {
+    transform: translateX(-2px) rotate(-3.5deg);
+  }
+  58% {
+    transform: translateX(0.5px) rotate(1deg);
+  }
+}
+
+@keyframes coupleHeartFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(0.95);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translateY(-7px) scale(1.08);
+    opacity: 0.95;
+  }
+}
+
+@keyframes wonderlandSnowmanHappy {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  30% {
+    transform: rotate(-1.6deg) scale(1.015, 0.99);
+  }
+  65% {
+    transform: rotate(1.6deg) scale(0.99, 1.015);
+  }
+}
+
+@keyframes pixelPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.45);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pixelDropIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-44px) scale(0.75);
+  }
+  75% {
+    opacity: 1;
+    transform: translateY(4px) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pixelSlideLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-84px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes pixelSlideRight {
+  0% {
+    opacity: 0;
+    transform: translate(72px, -28px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes pixelMarkerBlink {
+  0%, 100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 0.45;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
