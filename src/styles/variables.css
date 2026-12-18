@@ -1,0 +1,76 @@
+:root {
+  /* --- Core Dark Brown Christmas Palette --- */
+  --bg-1: #1e100b;
+  --bg-2: #3b2118;
+  --bg-3: #2a1510;
+
+  /* High-Contrast Readable Text Tokens */
+  --text: #f8efe2;
+  --text-main: var(--text);
+  --text-body: rgba(248, 239, 226, 0.90);
+  --text-muted: rgba(248, 239, 226, 0.80);
+  --text-light: rgba(248, 239, 226, 0.74);
+
+  --gold: #d9b36c;
+  --gold-bright: #f2d497;
+  --gold-soft: rgba(217, 179, 108, 0.14);
+  --gold-border: rgba(217, 179, 108, 0.25);
+  --gold-border-strong: rgba(217, 179, 108, 0.45);
+  --gold-glow: rgba(217, 179, 108, 0.35);
+
+  --burgundy: #9e2638;
+  --burgundy-deep: #721826;
+  --burgundy-soft: rgba(158, 38, 56, 0.28);
+  --crimson: var(--burgundy);
+  --crimson-border: rgba(217, 179, 108, 0.38);
+
+  --pine: #2d6a4f;
+  --pine-bright: #7ac7a1;
+  --pine-soft: rgba(45, 106, 79, 0.24);
+
+  --rose-accent: #f0a1b3;
+  --rose-primary: var(--rose-accent);
+
+  /* Dark Frosted Glass Surfaces */
+  --glass-bg: rgba(255, 248, 235, 0.06);
+  --glass-bg-elevated: rgba(34, 18, 13, 0.82);
+  --glass-bg-cell: rgba(255, 248, 235, 0.065);
+  --glass-border: rgba(217, 179, 108, 0.28);
+  --hairline-gold: rgba(217, 179, 108, 0.25);
+
+  /* Warm Parchment Stationery (Love Letter) */
+  --parchment-bg-1: #f9f0e0;
+  --parchment-bg-2: #efe0c5;
+  --parchment-ink: #321b13;
+  --parchment-muted: #5c3a2b;
+
+  /* Shadows */
+  --shadow-soft: 0 16px 40px -12px rgba(8, 3, 2, 0.55), 0 4px 14px -4px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 26px 60px -14px rgba(6, 2, 1, 0.7), 0 10px 24px -8px rgba(0, 0, 0, 0.45);
+  --shadow-burgundy: 0 14px 32px -8px rgba(158, 38, 56, 0.55), 0 0 24px rgba(217, 179, 108, 0.28);
+
+  /* Font Families */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  /* Fluid Type Scale (rem-based for accessibility & zoom) */
+  --fs-xs: clamp(0.78rem, 0.70rem + 0.15vw, 0.95rem);
+  --fs-sm: clamp(0.90rem, 0.82rem + 0.20vw, 1.10rem);
+  --fs-base: clamp(1.05rem, 0.95rem + 0.30vw, 1.30rem);
+  --fs-md: clamp(1.25rem, 1.05rem + 0.60vw, 1.70rem);
+  --fs-lg: clamp(1.75rem, 1.30rem + 1.40vw, 2.60rem);
+  --fs-xl: clamp(2.40rem, 1.60rem + 2.60vw, 4.20rem);
+  --fs-hero: clamp(2.80rem, 1.80rem + 3.80vw, 6.00rem);
+
+  /* Radii */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 34px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
